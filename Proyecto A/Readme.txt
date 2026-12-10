@@ -1,0 +1,2 @@
+Una noche, el protagonista sale a recorrer su barrio, inspirado en las calles y casas de Escobar. Mientras camina, descubre pequeñas luces flotantes que parecen almas perdidas.
+Al intentar acercarse, se da cuenta de que una luz grande y brillante la está persiguiendo. Para descubrir qué está pasando, deberá recuperar las almas, explorar distintos lugares y encontrar una puerta misteriosa antes de que el tiempo se termine.
