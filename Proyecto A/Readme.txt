@@ -1,1 +1,1 @@
-Informacion sobre el Proyecto A
+Actividades del Nivel 1: Niveles en Lightbot, niveles de programación en bloque del juego Frozen de Code.org, y proyecto en Scratch de un gato el cual debe llegar a su cucha sin tocar las paredes que rodean el laberinto, utilizando variables, disfraces y distintos elementos del programa.
